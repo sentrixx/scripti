@@ -1,5 +1,3 @@
-# Практика 2-А. Калькулятор площади и объёма
-
 from math import isfinite
 from PyQt5.QtWidgets import QApplication, QMainWindow, QLabel, QLineEdit, QPushButton
 

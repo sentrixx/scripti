@@ -6,7 +6,7 @@ class AttributeTable:
         self.records = []
 
     def add_record(self, record):
-        # Проверяем все ключи до добавления записи.
+
         for key in record:
             if key not in self.field_names:
                 print("Лишнее поле:", key, "- запись не добавлена.")
@@ -48,7 +48,7 @@ class AttributeTable:
                 total += value
         return total
 
-    # Выводим поля в одном порядке для всей таблицы и результатов поиска.
+
     def print_rows(self, records):
         for record in records:
             for field in self.field_names:
@@ -69,7 +69,6 @@ class AttributeTable:
 if __name__ == "__main__":
     table = AttributeTable("regions", ["id", "name", "area", "type"])
 
-    # Тестовые записи. Площадь указана в км².
     table.add_record({"id": 1, "name": "Москва", "area": 2561, "type": "город"})
     table.add_record({"id": 2, "name": "Питер", "area": 1439, "type": "город"})
     table.add_record({"id": 3, "name": "Ленобласть", "area": 83908, "type": "область"})

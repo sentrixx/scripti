@@ -1,4 +1,3 @@
-# Практика 2-Б. Калькулятор с единицами измерения
 
 from math import isfinite
 from PyQt5.QtWidgets import QApplication, QMainWindow, QLabel, QLineEdit, QPushButton, QComboBox
